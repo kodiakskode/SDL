@@ -1,22 +1,17 @@
 {
-  "generated": "2026-11-30T00:57:45.747Z",
+  "generated": "2026-12-01T08:46:51.085Z",
   "source": "xero",
   "sample": false,
   "currency": "AUD",
   "current": {
-    "revenueMTD": 53678,
-    "revenueMTDPrev": 67929,
-    "outstanding": 32532,
-    "overdue": 32532,
-    "billsDue": 11434,
-    "openInvoices": 5
+    "revenueMTD": 16709,
+    "revenueMTDPrev": 53678,
+    "outstanding": 43795,
+    "overdue": 27086,
+    "billsDue": 15009,
+    "openInvoices": 4
   },
   "months": [
-    {
-      "m": "2025-12",
-      "invoiced": 187911,
-      "paid": 182465
-    },
     {
       "m": "2026-01",
       "invoiced": 23826,
@@ -71,12 +66,17 @@
       "m": "2026-11",
       "invoiced": 53678,
       "paid": 53678
+    },
+    {
+      "m": "2026-12",
+      "invoiced": 16709,
+      "paid": 0
     }
   ],
   "ageing": [
     {
       "bucket": "Current",
-      "amount": 0
+      "amount": 16709
     },
     {
       "bucket": "1–30",
@@ -88,15 +88,15 @@
     },
     {
       "bucket": "60+",
-      "amount": 12287
+      "amount": 6841
     }
   ],
   "jobs": {
     "category": "Jobs",
-    "totalJobs": 12,
-    "taggedInvoices": 36,
-    "untaggedInvoices": 74,
-    "untaggedAmount": 591193,
+    "totalJobs": 8,
+    "taggedInvoices": 29,
+    "untaggedInvoices": 62,
+    "untaggedAmount": 482306,
     "top": [
       {
         "name": "25 Howley Street, Rodd Point",
@@ -111,22 +111,10 @@
         "invoices": 10
       },
       {
-        "name": "7 Monteith Place, Baulkham Hills",
-        "invoiced": 33028,
-        "outstanding": 0,
-        "invoices": 3
-      },
-      {
         "name": "7 Streatfield Rd, Bellevue Hill Final Stage",
         "invoiced": 22999,
         "outstanding": 0,
         "invoices": 3
-      },
-      {
-        "name": "5 Bellevue St, Chatswood",
-        "invoiced": 19866,
-        "outstanding": 0,
-        "invoices": 1
       },
       {
         "name": "30 Samuel St, Ryde - Job 2",
@@ -137,12 +125,6 @@
       {
         "name": "25 Howley St, Rodd Point Planting & Additional Work",
         "invoiced": 7692,
-        "outstanding": 0,
-        "invoices": 2
-      },
-      {
-        "name": "30 Samuel St, Ryde",
-        "invoiced": 4533,
         "outstanding": 0,
         "invoices": 2
       },
@@ -161,12 +143,6 @@
       {
         "name": "7 Streatfield Rd, Bellevue Hill Job 2",
         "invoiced": 1734,
-        "outstanding": 0,
-        "invoices": 1
-      },
-      {
-        "name": "9 City Rd, Camperdown Job 3",
-        "invoiced": 1680,
         "outstanding": 0,
         "invoices": 1
       }
@@ -185,22 +161,10 @@
         "invoices": 10
       },
       {
-        "name": "7 Monteith Place, Baulkham Hills",
-        "invoiced": 33028,
-        "outstanding": 0,
-        "invoices": 3
-      },
-      {
         "name": "7 Streatfield Rd, Bellevue Hill Final Stage",
         "invoiced": 22999,
         "outstanding": 0,
         "invoices": 3
-      },
-      {
-        "name": "5 Bellevue St, Chatswood",
-        "invoiced": 19866,
-        "outstanding": 0,
-        "invoices": 1
       },
       {
         "name": "30 Samuel St, Ryde - Job 2",
@@ -211,12 +175,6 @@
       {
         "name": "25 Howley St, Rodd Point Planting & Additional Work",
         "invoiced": 7692,
-        "outstanding": 0,
-        "invoices": 2
-      },
-      {
-        "name": "30 Samuel St, Ryde",
-        "invoiced": 4533,
         "outstanding": 0,
         "invoices": 2
       },
@@ -235,12 +193,6 @@
       {
         "name": "7 Streatfield Rd, Bellevue Hill Job 2",
         "invoiced": 1734,
-        "outstanding": 0,
-        "invoices": 1
-      },
-      {
-        "name": "9 City Rd, Camperdown Job 3",
-        "invoiced": 1680,
         "outstanding": 0,
         "invoices": 1
       }
