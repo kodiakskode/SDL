@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T08:46:51.085Z",
+  "generated": "2026-12-02T15:21:54.457Z",
   "source": "xero",
   "sample": false,
   "currency": "AUD",
@@ -8,7 +8,7 @@
     "revenueMTDPrev": 53678,
     "outstanding": 43795,
     "overdue": 27086,
-    "billsDue": 15009,
+    "billsDue": 16041,
     "openInvoices": 4
   },
   "months": [
