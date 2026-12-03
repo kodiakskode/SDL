@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-02T15:21:54.457Z",
+  "generated": "2026-12-03T20:01:25.495Z",
   "source": "xero",
   "sample": false,
   "currency": "AUD",
   "current": {
-    "revenueMTD": 16709,
-    "revenueMTDPrev": 53678,
-    "outstanding": 43795,
-    "overdue": 27086,
+    "revenueMTD": 25314,
+    "revenueMTDPrev": 55865,
+    "outstanding": 45982,
+    "overdue": 29273,
     "billsDue": 16041,
-    "openInvoices": 4
+    "openInvoices": 5
   },
   "months": [
     {
@@ -64,13 +64,13 @@
     },
     {
       "m": "2026-11",
-      "invoiced": 53678,
+      "invoiced": 55865,
       "paid": 53678
     },
     {
       "m": "2026-12",
-      "invoiced": 16709,
-      "paid": 0
+      "invoiced": 25314,
+      "paid": 8605
     }
   ],
   "ageing": [
@@ -80,7 +80,7 @@
     },
     {
       "bucket": "1–30",
-      "amount": 0
+      "amount": 2187
     },
     {
       "bucket": "31–60",
@@ -93,8 +93,8 @@
   ],
   "jobs": {
     "category": "Jobs",
-    "totalJobs": 8,
-    "taggedInvoices": 29,
+    "totalJobs": 10,
+    "taggedInvoices": 31,
     "untaggedInvoices": 62,
     "untaggedAmount": 482306,
     "top": [
@@ -123,6 +123,12 @@
         "invoices": 3
       },
       {
+        "name": "3 Wright Place, Casula",
+        "invoiced": 7823,
+        "outstanding": 0,
+        "invoices": 1
+      },
+      {
         "name": "25 Howley St, Rodd Point Planting & Additional Work",
         "invoiced": 7692,
         "outstanding": 0,
@@ -132,6 +138,12 @@
         "name": "83 Gowrie St, Newtown",
         "invoiced": 2142,
         "outstanding": 0,
+        "invoices": 1
+      },
+      {
+        "name": "7 Ainslie Pde, Carlingford",
+        "invoiced": 1988,
+        "outstanding": 2187,
         "invoices": 1
       },
       {
@@ -173,6 +185,12 @@
         "invoices": 3
       },
       {
+        "name": "3 Wright Place, Casula",
+        "invoiced": 7823,
+        "outstanding": 0,
+        "invoices": 1
+      },
+      {
         "name": "25 Howley St, Rodd Point Planting & Additional Work",
         "invoiced": 7692,
         "outstanding": 0,
@@ -182,6 +200,12 @@
         "name": "83 Gowrie St, Newtown",
         "invoiced": 2142,
         "outstanding": 0,
+        "invoices": 1
+      },
+      {
+        "name": "7 Ainslie Pde, Carlingford",
+        "invoiced": 1988,
+        "outstanding": 2187,
         "invoices": 1
       },
       {
