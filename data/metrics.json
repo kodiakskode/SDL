@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T20:01:25.495Z",
+  "generated": "2026-12-05T01:27:49.861Z",
   "source": "xero",
   "sample": false,
   "currency": "AUD",
@@ -7,7 +7,7 @@
     "revenueMTD": 25314,
     "revenueMTDPrev": 55865,
     "outstanding": 45982,
-    "overdue": 29273,
+    "overdue": 45982,
     "billsDue": 16041,
     "openInvoices": 5
   },
@@ -76,11 +76,11 @@
   "ageing": [
     {
       "bucket": "Current",
-      "amount": 16709
+      "amount": 0
     },
     {
       "bucket": "1–30",
-      "amount": 2187
+      "amount": 18896
     },
     {
       "bucket": "31–60",
