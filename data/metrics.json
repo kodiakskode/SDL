@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-09T03:57:34.661Z",
+  "generated": "2026-12-10T07:58:37.030Z",
   "source": "xero",
   "sample": false,
   "currency": "AUD",
   "current": {
-    "revenueMTD": 25314,
+    "revenueMTD": 39238,
     "revenueMTDPrev": 55865,
-    "outstanding": 27086,
+    "outstanding": 41010,
     "overdue": 27086,
-    "billsDue": 21836,
-    "openInvoices": 3
+    "billsDue": 21765,
+    "openInvoices": 5
   },
   "months": [
     {
@@ -69,14 +69,14 @@
     },
     {
       "m": "2026-12",
-      "invoiced": 25314,
+      "invoiced": 39238,
       "paid": 25314
     }
   ],
   "ageing": [
     {
       "bucket": "Current",
-      "amount": 0
+      "amount": 13924
     },
     {
       "bucket": "1–30",
@@ -93,10 +93,10 @@
   ],
   "jobs": {
     "category": "Jobs",
-    "totalJobs": 10,
-    "taggedInvoices": 31,
-    "untaggedInvoices": 62,
-    "untaggedAmount": 482306,
+    "totalJobs": 22,
+    "taggedInvoices": 94,
+    "untaggedInvoices": 1,
+    "untaggedAmount": 2270,
     "top": [
       {
         "name": "25 Howley Street, Rodd Point",
@@ -105,58 +105,70 @@
         "invoices": 8
       },
       {
+        "name": "6 Janamba Ave, Kellyville",
+        "invoiced": 118621,
+        "outstanding": 4571,
+        "invoices": 9
+      },
+      {
         "name": "14 Walkom Ave, Forestville",
-        "invoiced": 76531,
+        "invoiced": 83321,
         "outstanding": 0,
-        "invoices": 10
+        "invoices": 11
+      },
+      {
+        "name": "44 Marmion St, Camperdown",
+        "invoiced": 78604,
+        "outstanding": 13924,
+        "invoices": 12
       },
       {
         "name": "7 Streatfield Rd, Bellevue Hill Final Stage",
-        "invoiced": 22999,
+        "invoiced": 66382,
         "outstanding": 0,
-        "invoices": 3
-      },
-      {
-        "name": "30 Samuel St, Ryde - Job 2",
-        "invoiced": 13552,
-        "outstanding": 0,
-        "invoices": 3
-      },
-      {
-        "name": "3 Wright Place, Casula",
-        "invoiced": 7823,
-        "outstanding": 0,
-        "invoices": 1
-      },
-      {
-        "name": "25 Howley St, Rodd Point Planting & Additional Work",
-        "invoiced": 7692,
-        "outstanding": 0,
-        "invoices": 2
-      },
-      {
-        "name": "83 Gowrie St, Newtown",
-        "invoiced": 2142,
-        "outstanding": 0,
-        "invoices": 1
-      },
-      {
-        "name": "7 Ainslie Pde, Carlingford",
-        "invoiced": 1988,
-        "outstanding": 0,
-        "invoices": 1
+        "invoices": 7
       },
       {
         "name": "12 Hanks St, Ashfield",
-        "invoiced": 1894,
+        "invoiced": 45851,
+        "outstanding": 0,
+        "invoices": 8
+      },
+      {
+        "name": "114 Blackbutts Rd, Frenchs Forest",
+        "invoiced": 39169,
+        "outstanding": 0,
+        "invoices": 6
+      },
+      {
+        "name": "9 Anembo Cres, Killara",
+        "invoiced": 26793,
+        "outstanding": 0,
+        "invoices": 7
+      },
+      {
+        "name": "5 Bellevue St, Chatswood",
+        "invoiced": 21289,
         "outstanding": 0,
         "invoices": 1
       },
       {
-        "name": "7 Streatfield Rd, Bellevue Hill Job 2",
-        "invoiced": 1734,
-        "outstanding": 0,
+        "name": "33 Tamarama St, Tamarama",
+        "invoiced": 20245,
+        "outstanding": 20245,
         "invoices": 1
+      },
+      {
+        "name": "338 Norton St, Leichhardt",
+        "invoiced": 17540,
+        "outstanding": 0,
+        "invoices": 3
+      },
+      {
+        "name": "25 Howley St, Rodd Point Planting & Additional Work",
+        "invoiced": 16199,
+        "outstanding": 0,
+        "invoices": 3
       }
     ],
     "all": [
@@ -167,14 +179,74 @@
         "invoices": 8
       },
       {
+        "name": "6 Janamba Ave, Kellyville",
+        "invoiced": 118621,
+        "outstanding": 4571,
+        "invoices": 9
+      },
+      {
         "name": "14 Walkom Ave, Forestville",
-        "invoiced": 76531,
+        "invoiced": 83321,
         "outstanding": 0,
-        "invoices": 10
+        "invoices": 11
+      },
+      {
+        "name": "44 Marmion St, Camperdown",
+        "invoiced": 78604,
+        "outstanding": 13924,
+        "invoices": 12
       },
       {
         "name": "7 Streatfield Rd, Bellevue Hill Final Stage",
-        "invoiced": 22999,
+        "invoiced": 66382,
+        "outstanding": 0,
+        "invoices": 7
+      },
+      {
+        "name": "12 Hanks St, Ashfield",
+        "invoiced": 45851,
+        "outstanding": 0,
+        "invoices": 8
+      },
+      {
+        "name": "114 Blackbutts Rd, Frenchs Forest",
+        "invoiced": 39169,
+        "outstanding": 0,
+        "invoices": 6
+      },
+      {
+        "name": "9 Anembo Cres, Killara",
+        "invoiced": 26793,
+        "outstanding": 0,
+        "invoices": 7
+      },
+      {
+        "name": "5 Bellevue St, Chatswood",
+        "invoiced": 21289,
+        "outstanding": 0,
+        "invoices": 1
+      },
+      {
+        "name": "33 Tamarama St, Tamarama",
+        "invoiced": 20245,
+        "outstanding": 20245,
+        "invoices": 1
+      },
+      {
+        "name": "338 Norton St, Leichhardt",
+        "invoiced": 17540,
+        "outstanding": 0,
+        "invoices": 3
+      },
+      {
+        "name": "25 Howley St, Rodd Point Planting & Additional Work",
+        "invoiced": 16199,
+        "outstanding": 0,
+        "invoices": 3
+      },
+      {
+        "name": "30 Samuel St, Ryde",
+        "invoiced": 14294,
         "outstanding": 0,
         "invoices": 3
       },
@@ -185,32 +257,44 @@
         "invoices": 3
       },
       {
+        "name": "47 Pine Ave, Five Dock",
+        "invoiced": 11842,
+        "outstanding": 0,
+        "invoices": 1
+      },
+      {
+        "name": "83 Gowrie St, Newtown",
+        "invoiced": 11122,
+        "outstanding": 0,
+        "invoices": 3
+      },
+      {
         "name": "3 Wright Place, Casula",
         "invoiced": 7823,
         "outstanding": 0,
         "invoices": 1
       },
       {
-        "name": "25 Howley St, Rodd Point Planting & Additional Work",
-        "invoiced": 7692,
-        "outstanding": 0,
-        "invoices": 2
-      },
-      {
-        "name": "83 Gowrie St, Newtown",
-        "invoiced": 2142,
+        "name": "7 Monteith Place, Baulkham Hills",
+        "invoiced": 5766,
         "outstanding": 0,
         "invoices": 1
+      },
+      {
+        "name": "St Pauls College - 9 City Rd, Camperdown",
+        "invoiced": 5160,
+        "outstanding": 0,
+        "invoices": 1
+      },
+      {
+        "name": "20 Cormorant St, Marsden Park",
+        "invoiced": 2940,
+        "outstanding": 0,
+        "invoices": 3
       },
       {
         "name": "7 Ainslie Pde, Carlingford",
         "invoiced": 1988,
-        "outstanding": 0,
-        "invoices": 1
-      },
-      {
-        "name": "12 Hanks St, Ashfield",
-        "invoiced": 1894,
         "outstanding": 0,
         "invoices": 1
       },
