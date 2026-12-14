@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-13T07:48:07.767Z",
+  "generated": "2026-12-14T08:23:03.345Z",
   "source": "xero",
   "sample": false,
   "currency": "AUD",
   "current": {
     "revenueMTD": 39238,
     "revenueMTDPrev": 55865,
-    "outstanding": 41010,
+    "outstanding": 27086,
     "overdue": 27086,
-    "billsDue": 21765,
-    "openInvoices": 5
+    "billsDue": 19629,
+    "openInvoices": 3
   },
   "months": [
     {
@@ -70,13 +70,13 @@
     {
       "m": "2026-12",
       "invoiced": 39238,
-      "paid": 25314
+      "paid": 39238
     }
   ],
   "ageing": [
     {
       "bucket": "Current",
-      "amount": 13924
+      "amount": 0
     },
     {
       "bucket": "1–30",
@@ -119,7 +119,7 @@
       {
         "name": "44 Marmion St, Camperdown",
         "invoiced": 78604,
-        "outstanding": 13924,
+        "outstanding": 0,
         "invoices": 12
       },
       {
@@ -193,7 +193,7 @@
       {
         "name": "44 Marmion St, Camperdown",
         "invoiced": 78604,
-        "outstanding": 13924,
+        "outstanding": 0,
         "invoices": 12
       },
       {
