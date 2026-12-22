@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-20T22:00:40.880Z",
+  "generated": "2026-12-22T01:06:12.211Z",
   "source": "xero",
   "sample": false,
   "currency": "AUD",
   "current": {
-    "revenueMTD": 39238,
+    "revenueMTD": 41302,
     "revenueMTDPrev": 55865,
-    "outstanding": 27086,
+    "outstanding": 29150,
     "overdue": 27086,
-    "billsDue": 19629,
-    "openInvoices": 3
+    "billsDue": 17220,
+    "openInvoices": 4
   },
   "months": [
     {
@@ -69,14 +69,14 @@
     },
     {
       "m": "2026-12",
-      "invoiced": 39238,
+      "invoiced": 41302,
       "paid": 39238
     }
   ],
   "ageing": [
     {
       "bucket": "Current",
-      "amount": 0
+      "amount": 2064
     },
     {
       "bucket": "1–30",
@@ -84,19 +84,19 @@
     },
     {
       "bucket": "31–60",
-      "amount": 20245
+      "amount": 0
     },
     {
       "bucket": "60+",
-      "amount": 6841
+      "amount": 27086
     }
   ],
   "jobs": {
     "category": "Jobs",
     "totalJobs": 22,
     "taggedInvoices": 94,
-    "untaggedInvoices": 1,
-    "untaggedAmount": 2270,
+    "untaggedInvoices": 2,
+    "untaggedAmount": 4334,
     "top": [
       {
         "name": "25 Howley Street, Rodd Point",
