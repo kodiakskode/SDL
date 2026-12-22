@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-22T01:06:12.211Z",
+  "generated": "2026-12-22T23:37:10.318Z",
   "source": "xero",
   "sample": false,
   "currency": "AUD",
   "current": {
     "revenueMTD": 41302,
     "revenueMTDPrev": 55865,
-    "outstanding": 29150,
+    "outstanding": 27086,
     "overdue": 27086,
     "billsDue": 17220,
-    "openInvoices": 4
+    "openInvoices": 3
   },
   "months": [
     {
@@ -70,13 +70,13 @@
     {
       "m": "2026-12",
       "invoiced": 41302,
-      "paid": 39238
+      "paid": 41302
     }
   ],
   "ageing": [
     {
       "bucket": "Current",
-      "amount": 2064
+      "amount": 0
     },
     {
       "bucket": "1–30",
