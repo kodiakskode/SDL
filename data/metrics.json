@@ -1,22 +1,17 @@
 {
-  "generated": "2026-12-31T23:56:56.032Z",
+  "generated": "2027-01-02T00:23:23.940Z",
   "source": "xero",
   "sample": false,
   "currency": "AUD",
   "current": {
-    "revenueMTD": 41302,
-    "revenueMTDPrev": 55865,
+    "revenueMTD": 0,
+    "revenueMTDPrev": 41302,
     "outstanding": 27086,
     "overdue": 27086,
     "billsDue": 17220,
     "openInvoices": 3
   },
   "months": [
-    {
-      "m": "2026-01",
-      "invoiced": 23826,
-      "paid": 23826
-    },
     {
       "m": "2026-02",
       "invoiced": 38581,
@@ -71,6 +66,11 @@
       "m": "2026-12",
       "invoiced": 41302,
       "paid": 41302
+    },
+    {
+      "m": "2027-01",
+      "invoiced": 0,
+      "paid": 0
     }
   ],
   "ageing": [
@@ -93,8 +93,8 @@
   ],
   "jobs": {
     "category": "Jobs",
-    "totalJobs": 22,
-    "taggedInvoices": 94,
+    "totalJobs": 21,
+    "taggedInvoices": 90,
     "untaggedInvoices": 2,
     "untaggedAmount": 4334,
     "top": [
@@ -130,21 +130,21 @@
       },
       {
         "name": "12 Hanks St, Ashfield",
-        "invoiced": 45851,
+        "invoiced": 42386,
         "outstanding": 0,
-        "invoices": 8
-      },
-      {
-        "name": "114 Blackbutts Rd, Frenchs Forest",
-        "invoiced": 39169,
-        "outstanding": 0,
-        "invoices": 6
+        "invoices": 7
       },
       {
         "name": "9 Anembo Cres, Killara",
         "invoiced": 26793,
         "outstanding": 0,
         "invoices": 7
+      },
+      {
+        "name": "114 Blackbutts Rd, Frenchs Forest",
+        "invoiced": 25734,
+        "outstanding": 0,
+        "invoices": 5
       },
       {
         "name": "5 Bellevue St, Chatswood",
@@ -204,21 +204,21 @@
       },
       {
         "name": "12 Hanks St, Ashfield",
-        "invoiced": 45851,
+        "invoiced": 42386,
         "outstanding": 0,
-        "invoices": 8
-      },
-      {
-        "name": "114 Blackbutts Rd, Frenchs Forest",
-        "invoiced": 39169,
-        "outstanding": 0,
-        "invoices": 6
+        "invoices": 7
       },
       {
         "name": "9 Anembo Cres, Killara",
         "invoiced": 26793,
         "outstanding": 0,
         "invoices": 7
+      },
+      {
+        "name": "114 Blackbutts Rd, Frenchs Forest",
+        "invoiced": 25734,
+        "outstanding": 0,
+        "invoices": 5
       },
       {
         "name": "5 Bellevue St, Chatswood",
@@ -275,12 +275,6 @@
         "invoices": 1
       },
       {
-        "name": "7 Monteith Place, Baulkham Hills",
-        "invoiced": 5766,
-        "outstanding": 0,
-        "invoices": 1
-      },
-      {
         "name": "St Pauls College - 9 City Rd, Camperdown",
         "invoiced": 5160,
         "outstanding": 0,
@@ -288,9 +282,9 @@
       },
       {
         "name": "20 Cormorant St, Marsden Park",
-        "invoiced": 2940,
+        "invoiced": 2200,
         "outstanding": 0,
-        "invoices": 3
+        "invoices": 2
       },
       {
         "name": "7 Ainslie Pde, Carlingford",
